@@ -1,3 +1,4 @@
+// Test du déclenchement automatique par webhook GitHub
 pipeline {
     agent {
         label 'java'
